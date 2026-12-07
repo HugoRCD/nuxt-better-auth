@@ -14,22 +14,22 @@
     "db:migrate": "nuxt db migrate"
   },
   "dependencies": {
-    "@better-auth/infra": "^0.4.31",
+    "@better-auth/infra": "^0.4.34",
     "@electric-sql/pglite": "^0.6.1",
     "@iconify-json/heroicons": "^1.2.3",
-    "@iconify-json/lucide": "^1.2.160",
-    "@iconify-json/simple-icons": "^1.2.104",
+    "@iconify-json/lucide": "^1.2.164",
+    "@iconify-json/simple-icons": "^1.2.105",
     "@nuxt/ui": "^4.13.1",
-    "@nuxthub/core": "^0.10.13",
+    "@nuxthub/core": "^0.10.15",
     "@shelve/cli": "^5.3.0",
     "@vueuse/core": "^14.4.0",
-    "better-auth": "^1.7.28",
+    "better-auth": "^1.7.29",
     "drizzle-orm": "^0.45.4",
     "ioredis": "^5.11.1",
-    "nuxt": "^4.7.0",
-    "postgres": "^3.4.9",
-    "vue": "^3.5.46",
-    "vue-router": "^5.5.3",
+    "nuxt": "^4.7.1",
+    "postgres": "^3.4.10",
+    "vue": "^3.5.47",
+    "vue-router": "^5.6.1",
     "zod": "^4.6.7"
   },
   "devDependencies": {
@@ -37,8 +37,8 @@
     "drizzle-kit": "^0.31.11",
     "eslint": "^9.39.5",
     "typescript": "^6.0.3",
-    "vue-tsc": "^3.3.14",
-    "wrangler": "^4.169.0"
+    "vue-tsc": "^3.4.0",
+    "wrangler": "^4.171.0"
   },
   "packageManager": "pnpm@11.29.0"
 }
