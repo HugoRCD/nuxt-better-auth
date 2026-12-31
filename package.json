@@ -14,11 +14,11 @@
     "db:migrate": "nuxt db migrate"
   },
   "dependencies": {
-    "@better-auth/infra": "^0.4.36",
+    "@better-auth/infra": "^0.4.38",
     "@electric-sql/pglite": "^0.6.4",
     "@iconify-json/heroicons": "^1.2.3",
-    "@iconify-json/lucide": "^1.2.169",
-    "@iconify-json/simple-icons": "^1.2.107",
+    "@iconify-json/lucide": "^1.2.170",
+    "@iconify-json/simple-icons": "^1.2.108",
     "@nuxt/ui": "^4.13.3",
     "@nuxthub/core": "^0.10.17",
     "@shelve/cli": "^5.3.1",
@@ -27,7 +27,7 @@
     "drizzle-orm": "^0.45.4",
     "ioredis": "^5.11.1",
     "nuxt": "^4.7.1",
-    "postgres": "^3.4.11",
+    "postgres": "^3.4.12",
     "vue": "^3.5.48",
     "vue-router": "^5.7.7",
     "zod": "^4.6.7"
@@ -37,7 +37,7 @@
     "drizzle-kit": "^0.31.11",
     "eslint": "^9.39.5",
     "typescript": "^6.0.3",
-    "vue-tsc": "^3.4.4",
+    "vue-tsc": "^3.4.5",
     "wrangler": "^4.177.0"
   },
   "packageManager": "pnpm@11.29.1"
